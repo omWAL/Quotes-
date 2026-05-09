@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Yt from './Yt'
+import Quotes from './Quotes'
 import './App.css'
 
 function App() {
@@ -7,7 +7,7 @@ function App() {
 
   return (
     <>
-     <Yt />
+     <Quotes  />
     </>
   )
 }
